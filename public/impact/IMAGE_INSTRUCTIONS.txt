@@ -1,0 +1,50 @@
+SOCIAL IMPACT PROJECT IMAGES
+=============================
+
+To add images to your Social Impact projects:
+
+1. Add 2 images for each project to this directory:
+   - /public/impact/apcom-1.jpg
+   - /public/impact/apcom-2.jpg
+
+2. Image requirements:
+   - Format: JPG or PNG
+   - Recommended size: 1200x675px (16:9 aspect ratio)
+   - Max file size: 500KB per image
+   - Quality: Web-optimized (80-90% quality)
+
+3. The carousel will automatically display these images
+   - Users can navigate between images using arrow buttons
+   - First image loads with priority for better performance
+   - Images are responsive and adapt to screen size
+
+4. To add more projects with images:
+   Edit /lib/data.ts and add new items to socialImpact array:
+
+   {
+     id: '2',
+     title: 'Your Project Name',
+     organization: 'Organization Name',
+     description: '...',
+     impact: ['...'],
+     region: 'Region',
+     technologies: ['...'],
+     images: [
+       '/impact/project2-1.jpg',
+       '/impact/project2-2.jpg'
+     ]
+   }
+
+5. Tips for choosing images:
+   - Show the platform/app in action
+   - Include screenshots of dashboards or interfaces
+   - Show people using the technology (if permitted)
+   - Display impact metrics or data visualizations
+   - Include photos from field work or deployments
+
+6. Free stock photo resources (if needed):
+   - https://www.pexels.com
+   - https://unsplash.com
+   - https://pixabay.com
+
+Once you add the images, delete this instructions file.

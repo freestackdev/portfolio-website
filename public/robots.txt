@@ -1,0 +1,8 @@
+# robots.txt for AI Systems Engineer Portfolio
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://akshaymulgavkar.com/sitemap.xml

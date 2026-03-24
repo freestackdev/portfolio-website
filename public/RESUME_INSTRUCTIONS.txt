@@ -1,0 +1,21 @@
+RESUME PDF INSTRUCTIONS
+=======================
+
+To enable CV downloads on your portfolio website:
+
+1. Create or export your resume as a PDF file
+2. Name it: resume.pdf
+3. Place it in this directory: /public/resume.pdf
+4. The download functionality will automatically work
+
+The CV download button will:
+- Trigger the download of /public/resume.pdf
+- Track download analytics in Supabase
+- Show a success notification to the user
+
+Note: The download will work even if tracking fails, ensuring users can always access your CV.
+
+File location: /public/resume.pdf
+Expected filename: resume.pdf (exactly this name)
+
+Once you add the file, you can delete this instructions file.
